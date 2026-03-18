@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header {
+    background-color: #1f2937;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 190px 50px 190px;
+}
+
+.logo {
+    font-size: 24px;
+    color: #f9faf8;
+    align-self: center;
+}
+
+a {
+    text-decoration: none;
+     color: #e5e7eb;
+     font-size: 18px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.Hero{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1f2937;
+    padding: 0 190px 80px 190px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+    width: 350px;
+    margin: 0;
+}
+
+.herosubtext {
+    width: 430px;
+    color: #e5e7eb;
+    margin: 0 0 10px 0;
+}
+
+.img{
+    height: 250px;
+    width: 500px;
+}
+
+.buttonOne {
+ background-color: #3882f6;
+ padding: 8px 28px;
+ color: #ffffff;
+ border-color: transparent;
+ border-radius: 8px;
+} 
+
+.infoHeader {
+    text-align: center;
+    font-weight: 900;
+    font-size: 36px;
+    color: #1f2937;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box {
+    height: 120px;
+    width: 120px;
+    border-radius: 10px;
+    border: 2px solid #3882f6;
+}
+
+.cardHouse {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 0 50px 0;
+}
+
+.cardHouseText {
+    width: 140px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.sectionThree {
+    background-color: #E5E7EB;
+   text-align: center;
+   padding: 70px;
+}
+
+.quote {
+    display: inline-block;
+    text-align: left;
+}
+
+.quote em {
+    font-size: 36px;
+    font-weight: 300;
+    color:#1f2937;
+    display: block;
+    width: 845px;
+}
+
+.quote cite {
+    display: block;
+    text-align: right;
+    font-weight: 900;
+}
+
+
+.sectionFour {
+    background-color: #3882f6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 60px;
+    border-radius: 8px;
+    padding: 40px 60px;
+}
+
+.signButton {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 10px 30px;
+    background-color: #3882f6;
+    border: 1px solid #f9faf8;
+    border-radius: 8px;
+    color: #f9faf8;
+    font-weight: 800;
+}
+
+.callTextOne, 
+.callTextTwo {
+    color: #f9faf8;
+    margin: 0;
+}
+
+footer {
+    background-color: #1f2937;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f9faf8;
+}
+
